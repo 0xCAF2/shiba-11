@@ -6,8 +6,8 @@ import {
   f as i,
   g as a,
   h as o,
-  i as s,
-  l as ee,
+  i as ee,
+  l as s,
   m as te,
   n as ne,
   o as re,
@@ -17,7 +17,7 @@ import {
   t as u,
   v as d,
   y as f,
-} from "./preact-C4uzl3YI.js"
+} from "./preact-Bu7Jyni6.js"
 var {
     blocks: ae,
     lists: oe,
@@ -180,12 +180,13 @@ var {
     ],
   },
   m = e((e, t, n) => {
-    ;(function (n, r) {
-      if (typeof define == `function` && define.amd) define([], r)
-      else if (typeof e == `object`) t.exports = r()
+    var r
+    ;(function (n, i) {
+      if (typeof r == `function` && r.amd) r([], i)
+      else if (typeof e == `object`) t.exports = i()
       else {
-        var i = r()
-        for (var a in i) n.Blockly.Msg[a] = i[a]
+        var a = i()
+        for (var o in a) n.Blockly.Msg[o] = a[o]
       }
     })(n, function () {
       var e = e || { Msg: Object.create(null) }
@@ -2312,7 +2313,7 @@ var Z = ie(`blockly-div`, {
     zoom: { startScale: 0.7 },
     sounds: !1,
   }),
-  Q = new s(Z, `ja`)
+  Q = new ee(Z, `ja`)
 if (new Set([`ja`, `memorize`, `conditional`, `loop`]).has(Q.key)) {
   let e = await (await fetch(`./blocks/${Q.key}.json`)).json()
   Q.loadWorkspace(e)
@@ -2332,7 +2333,7 @@ if (new Set([`ja`, `memorize`, `conditional`, `loop`]).has(Q.key)) {
 var $ = new u()
 function Ff() {
   return (
-    $.requestRerun(), c(ee, { children: c(ne, { code: t.value, renderer: $ }) })
+    $.requestRerun(), c(n, { children: c(ne, { code: t.value, renderer: $ }) })
   )
 }
-n(c(Ff, {}), document.getElementById(`root`))
+s(c(Ff, {}), document.getElementById(`root`))

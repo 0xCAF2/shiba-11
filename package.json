@@ -5,28 +5,28 @@
   "module": "index.ts",
   "scripts": {
     "test": "vp test -r tests",
-    "build": "vp build && rm -rf docs && mv page/dist docs && git checkout ./docs/CNAME && cp -r page/ja/editor/blocks docs/ja/editor && cp -r page/en/editor/blocks docs/en/editor",
+    "build": "vp build && rm -rf docs && mv page/dist docs && cp -r page/ja/editor/blocks docs/ja/editor && cp -r page/en/editor/blocks docs/en/editor",
     "prepare": "vp config"
   },
   "dependencies": {
-    "@blockly/theme-dark": "^13.4.0",
-    "@preact/signals": "^2.11.3",
-    "blockly": "^13.4.0",
-    "preact": "^11.0.2"
+    "@blockly/theme-dark": "^13.5.0",
+    "@preact/signals": "^2.11.4",
+    "blockly": "^13.5.0",
+    "preact": "^11.2.0"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "typescript": "^7.0.2",
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0",
-    "vite-plus": "1.4.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+    "vite-plus": "1.9.0"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.4.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0"
   },
   "devEngines": {
     "packageManager": {
       "name": "bun",
-      "version": "1.4.2",
+      "version": "1.4.5",
       "onFail": "download"
     }
   }

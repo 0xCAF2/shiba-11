@@ -13,7 +13,7 @@ import {
   s as d,
   t as f,
   u as p,
-} from "./preact-C4uzl3YI.js"
+} from "./preact-Bu7Jyni6.js"
 var m = l(`blockly-div`, {
     theme: n,
     toolbox: p,
@@ -42,7 +42,7 @@ if (new Set([`en`, `memorize`, `conditional`, `loop`]).has(h.key)) {
 var g = new f()
 function _() {
   return (
-    g.requestRerun(), u(a, { children: u(s, { code: e.value, renderer: g }) })
+    g.requestRerun(), u(t, { children: u(s, { code: e.value, renderer: g }) })
   )
 }
-t(u(_, {}), document.getElementById(`root`))
+a(u(_, {}), document.getElementById(`root`))
